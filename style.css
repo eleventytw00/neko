@@ -177,6 +177,7 @@ h1 {
     -webkit-background-clip: text;
 
     -webkit-text-stroke: 1px rgba(255, 255, 255, 0.1);
+    font-family: 'Noto Serif JP' !important;
 }
 
 h2 {
